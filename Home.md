@@ -1,4 +1,5 @@
 Welcome to the Digital-Image-Processing-On-Android wiki!
+This is my project from university.
 
 คู่มือแนะนำคลาสต่างๆในแอปพลิเคชันการประมวลผลภาพดิจิทัล
 
